@@ -6,7 +6,7 @@ import { VAR_TYPE_LABEL } from '../format.ts';
 export const MAX_VARS = 12;
 
 /** A variable name box: keeps only characters a formula can carry, and never commits an empty name. */
-function NameInput({ value, onChange, label }: { value: string; onChange: (v: string) => void; label: string }) {
+export function NameInput({ value, onChange, label }: { value: string; onChange: (v: string) => void; label: string }) {
   const [text, setText] = useState(value);
   useEffect(() => setText(value), [value]);
   return (

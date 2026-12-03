@@ -1,6 +1,7 @@
 import { renderToString } from 'react-dom/server';
 import { describe, expect, test } from 'vitest';
 import { createLpModel, solve, templates } from '@caculater/lp-core';
+import { Canvas } from './calc/Canvas.tsx';
 import { FormulaEditor } from './calc/FormulaEditor.tsx';
 import { ModelTable } from './calc/ModelTable.tsx';
 import { Results } from './results/Results.tsx';
@@ -18,6 +19,7 @@ describe('render', () => {
           <>
             <ModelTable model={model} onChange={noop} />
             <FormulaEditor model={model} onChange={noop} />
+            <Canvas model={model} onChange={noop} solution={solve(model)} />
             <Results model={model} solution={solve(model)} />
           </>,
         );
