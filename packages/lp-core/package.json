@@ -1,0 +1,13 @@
+{
+  "name": "@caculater/lp-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Linear and integer programming engine: two-phase simplex, branch and bound, 2D geometry, and model templates. No DOM.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run"
+  }
+}
